@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router'
 import { Button } from '../../components/Button/Button'
+import { Impressum } from './Impressum'
 
 export function HomeScreen() {
   const navigate = useNavigate()
@@ -21,6 +22,9 @@ export function HomeScreen() {
         Measure and train your visual sustained attention with scientifically structured tests.
       </p>
       <Button onClick={() => navigate('/tests')}>Select a Test</Button>
+      <div style={{ marginTop: '4rem' }}>
+        <Impressum />
+      </div>
     </div>
   )
 }
